@@ -1,0 +1,98 @@
+done seed 0
+HIT Figure 7H G normal:odd seed 10 offset 5611 r=0.993 n 700
+HIT Figure 37 E normal:odd seed 10 offset 5611 r=0.993 n 700
+HIT Figure 37 G normal:odd seed 10 offset 6311 r=1.000 n 700
+HIT Figure 7C G normal:even seed 21 offset 1901 r=1.000 n 650
+HIT Figure 7C I normal:even seed 21 offset 12215 r=1.000 n 650
+HIT Figure 7C K normal:even seed 21 offset 7056 r=1.000 n 650
+HIT Figure 7H I normal:even seed 123 offset 1200 r=0.863 n 1200
+HIT Figure 7H K normal:even seed 123 offset 0 r=0.853 n 1200
+done seed 500
+done seed 1000
+done seed 1500
+done seed 2000
+done seed 2500
+done seed 3000
+done seed 3500
+done seed 4000
+done seed 4500
+done seed 5000
+('Figure 6E', 'E') |r|=1.000 normal:even seed 42 offset 100 n 100
+('Figure 6F', 'E') |r|=1.000 normal:even seed 42 offset 100 n 100
+('Figure 37', 'G') |r|=1.000 normal:odd seed 10 offset 6311 n 700
+('Figure 7C', 'I') |r|=1.000 normal:even seed 21 offset 12215 n 650
+('Figure 7C', 'K') |r|=1.000 normal:even seed 21 offset 7056 n 650
+('Figure 7C', 'G') |r|=1.000 normal:even seed 21 offset 1901 n 650
+('Figure 6E', 'D') |r|=1.000 normal:even seed 42 offset 0 n 100
+('Figure 6F', 'D') |r|=1.000 normal:even seed 42 offset 0 n 100
+('Figure 7H', 'G') |r|=0.993 normal:odd seed 10 offset 5611 n 700
+('Figure 37', 'E') |r|=0.993 normal:odd seed 10 offset 5611 n 700
+('Figure 7H', 'I') |r|=0.863 normal:even seed 123 offset 1200 n 1200
+('Figure 7H', 'K') |r|=0.853 normal:even seed 123 offset 0 n 1200
+('Figure 3D', 'E') |r|=0.774 normal:odd seed 1425 offset 18177 n 48
+('Figure 3D', 'F') |r|=0.755 normal:odd seed 3711 offset 12145 n 48
+('Figure S9', 'J') |r|=0.625 normal:odd seed 4395 offset 1384 n 69
+('Figure S9', 'L') |r|=0.614 normal:odd seed 4395 offset 1381 n 69
+('Figure S9', 'E') |r|=0.594 normal:odd seed 4395 offset 1380 n 69
+('Figure S9', 'F') |r|=0.589 normal:even seed 633 offset 8754 n 69
+('Figure S19', 'E') |r|=0.541 normal:odd seed 1597 offset 2600 n 135
+('Figure S9', 'K') |r|=0.531 normal:even seed 303 offset 6450 n 69
+('Figure S9', 'D') |r|=0.519 normal:even seed 2858 offset 13031 n 69
+('Figure S19', 'D') |r|=0.505 normal:even seed 2687 offset 5489 n 135
+('Figure 2C', 'E') |r|=0.384 normal:even seed 3650 offset 5978 n 351
+('Figure S16', 'F') |r|=0.384 normal:even seed 3650 offset 5978 n 351
+('Figure 2C', 'D') |r|=0.369 uniform seed 281 offset 9751 n 351
+('Figure S16', 'E') |r|=0.369 uniform seed 281 offset 9751 n 351
+('Figure S11', 'C') |r|=0.332 uniform seed 2350 offset 5203 n 501
+('Figure S11', 'D') |r|=0.295 normal:even seed 818 offset 2174 n 501
+('Figure 7H', 'F') |r|=0.285 normal:odd seed 2504 offset 10266 n 700
+('Figure 37', 'D') |r|=0.285 normal:odd seed 2504 offset 10266 n 700
+('Figure 37', 'F') |r|=0.285 normal:odd seed 2504 offset 10266 n 700
+('Figure S9', 'C') |r|=0.270 normal:odd seed 2871 offset 2887 n 69
+('Figure S9', 'I') |r|=0.270 normal:odd seed 2871 offset 2887 n 69
+('Figure 7C', 'F') |r|=0.247 uniform seed 956 offset 5892 n 650
+('Figure 7C', 'H') |r|=0.247 uniform seed 956 offset 5892 n 650
+('Figure 7C', 'J') |r|=0.247 uniform seed 956 offset 5892 n 650
+('Figure 5H', 'D') |r|=0.236 normal:even seed 4394 offset 9705 n 863
+('Figure 2H', 'D') |r|=0.215 normal:odd seed 4230 offset 6282 n 850
+('Figure S12', 'D') |r|=0.210 normal:even seed 4298 offset 2007 n 1001
+('Figure S6', 'D') |r|=0.206 normal:even seed 3704 offset 356 n 1000
+('Figure S12', 'C') |r|=0.205 uniform seed 3040 offset 1704 n 1001
+('Figure 6A', 'E') |r|=0.198 normal:even seed 2739 offset 3157 n 1000
+('Figure 6D', 'D') |r|=0.195 uniform seed 1458 offset 8955 n 1600
+('Figure 6D', 'G') |r|=0.195 uniform seed 1458 offset 8955 n 1600
+('Figure 2B', 'D') |r|=0.194 uniform seed 1189 offset 17394 n 1000
+('Figure 2D', 'D') |r|=0.194 uniform seed 1189 offset 17394 n 1000
+('Figure S4', 'D') |r|=0.194 uniform seed 1189 offset 17394 n 1000
+('Figure S5', 'D') |r|=0.194 uniform seed 1189 offset 17394 n 1000
+('Figure S6', 'C') |r|=0.194 uniform seed 1189 offset 17394 n 1000
+('Figure S5', 'E') |r|=0.191 normal:even seed 2290 offset 18819 n 1000
+('Figure 2D', 'E') |r|=0.190 uniform seed 3810 offset 17192 n 1000
+('Figure 2H', 'E') |r|=0.189 normal:odd seed 4438 offset 8909 n 850
+('Figure 6A', 'D') |r|=0.188 normal:even seed 4679 offset 5958 n 1000
+('Figure 6A', 'G') |r|=0.188 normal:even seed 4679 offset 5958 n 1000
+('Figure S4', 'E') |r|=0.182 normal:even seed 4066 offset 10045 n 1000
+('Figure 6A', 'H') |r|=0.181 normal:odd seed 4216 offset 6865 n 1000
+('Figure 6G', 'D') |r|=0.180 uniform seed 1458 offset 8956 n 2000
+('Figure S19', 'C') |r|=0.178 normal:even seed 297 offset 72 n 135
+('Figure 6D', 'H') |r|=0.177 normal:even seed 2783 offset 1876 n 1600
+('Figure 6D', 'E') |r|=0.173 uniform seed 1362 offset 4985 n 1600
+('Figure 2B', 'E') |r|=0.172 normal:even seed 277 offset 1964 n 1000
+('Figure 7H', 'H') |r|=0.163 normal:even seed 2178 offset 8293 n 1200
+('Figure 7H', 'J') |r|=0.163 normal:even seed 2178 offset 8293 n 1200
+('Figure 6G', 'F') |r|=0.160 normal:even seed 4243 offset 10695 n 2000
+('Figure 6G', 'E') |r|=0.154 normal:even seed 4361 offset 6279 n 2000
+('Figure S22', 'D') |r|=0.123 normal:odd seed 1798 offset 10368 n 5001
+('Figure S16', 'C') |r|=0.116 normal:odd seed 1265 offset 10124 n 3501
+('Figure S16', 'G') |r|=0.116 normal:odd seed 1265 offset 10124 n 3501
+('Figure S13', 'C') |r|=0.113 normal:odd seed 1038 offset 5035 n 3680
+('Figure S23', 'D') |r|=0.111 normal:even seed 4801 offset 447 n 5001
+('Figure S22', 'C') |r|=0.110 uniform seed 148 offset 6976 n 5001
+('Figure S23', 'C') |r|=0.110 uniform seed 148 offset 6976 n 5001
+('Figure 5H', 'F') |r|=0.107 normal:even seed 3541 offset 1921 n 863
+('Figure 5H', 'E') |r|=0.097 normal:odd seed 866 offset 15151 n 863
+('Figure S16', 'H') |r|=0.071 normal:even seed 4402 offset 13987 n 3501
+('Figure S16', 'D') |r|=0.033 normal:odd seed 386 offset 12361 n 3501
+('Figure S13', 'D') |r|=0.014 uniform seed 3579 offset 14430 n 3680
+('Figure S13', 'F') |r|=0.011 normal:even seed 181 offset 1047 n 3680
+('Figure S13', 'E') |r|=0.008 normal:even seed 4309 offset 13769 n 3680

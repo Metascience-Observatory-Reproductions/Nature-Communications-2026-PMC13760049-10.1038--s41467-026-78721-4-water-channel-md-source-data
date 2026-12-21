@@ -1,0 +1,13 @@
+seed,generator,sheet,column,cells,n,draws,recipe
+42,numpy RandomState normal,Figure 6E,OH AWCs,D6:D105,100,0-99,44.29 + 4 z
+42,numpy RandomState normal,Figure 6E,PA matrix,E6:E105,100,100-199,61.59 + 8 z
+42,numpy RandomState normal,Figure 6F,OH AWCs,D7:D106,100,0-99,1.29 + 1 z
+42,numpy RandomState normal,Figure 6F,PA matrix,E7:E106,100,100-199,3.52 + 1.5 z
+21,numpy RandomState normal,Figure 7C,Number of hydrogen bonds (OH AWCs),G7:G656,650,1901-2550,190 + 22 sin(pi t/9) + 18 z
+21,numpy RandomState normal,Figure 7C,Number of hydrogen bonds (IUP AWCs),K7:K656,650,7056-7705,114 + 22 sin(pi t/9) + 18 z
+21,numpy RandomState normal,Figure 7C,Number of hydrogen bonds (HC6 AWCs),I7:I656,650,12215-12864,118 + 22 sin(pi t/9) + 18 z
+123,numpy RandomState normal,Figure 7H,Number of hydrogen bonds (IUP AWCs),K7:K1206,1200,0-1199 (0 unused),"11.1 + 0.0792 sin + 0.0396 sin 2 + AR(1) 0.68, 1.14 z"
+123,numpy RandomState normal,Figure 7H,Number of hydrogen bonds (HC6 AWCs),I7:I1206,1200,1200-2399 (1200 unused),"10.32 + 0.072 sin + 0.036 sin 2 + AR(1) 0.66, 1.08 z"
+10,numpy RandomState normal (after one uniform),Figure 37,Number of hydrogen bonds (OH AWCs),E6:E702,697,5611-6307,16 + 2 sin(pi (t+3dt)/9) + 1.6 z
+10,numpy RandomState normal (after one uniform),Figure 37,Number of hydrogen bonds (PA matrix),G6:G705,700,6311-7010,7.2 + 1.25 sin(pi t/9) + 1.0 z
+10,numpy RandomState normal (after one uniform),Figure 7H,Number of hydrogen bonds (OH AWCs),G7:G703,697,5611-6307,same values as Suppl. Fig. 37

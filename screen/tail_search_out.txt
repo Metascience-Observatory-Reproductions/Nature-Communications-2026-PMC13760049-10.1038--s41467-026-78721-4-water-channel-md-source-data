@@ -1,0 +1,9 @@
+published: [15.82345 18.93402 18.19766] -> z needed: [0.32304 2.273   1.81861]
+seed 10 odd: positions where three consecutive draws fit: []
+   value 15.82345: nearest single draw 9208 gives 15.82344
+   value 18.93402: nearest single draw 195300 gives 18.93410
+   value 18.19766: nearest single draw 171143 gives 18.19749
+seed 10 even: positions where three consecutive draws fit: []
+   value 15.82345: nearest single draw 158923 gives 15.82346
+   value 18.93402: nearest single draw 197990 gives 18.93354
+   value 18.19766: nearest single draw 148789 gives 18.19766
