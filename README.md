@@ -3,7 +3,7 @@
 **Summary**
 
 - 6,844 Source Data cells equal NumPy legacy generator output to every printed digit: all 400 per-sample values of Figs. 6e/6f, all 1,950 hydrogen-bond counts of Fig. 7c, all 2,400 HC6/IUP counts of Fig. 7h, and 697 of 700 OH AWCs counts of Fig. 7h, repeated in Supplementary Fig. 37 beside its 700 PA matrix counts.
-- Figs. 6e/6f are `np.random.seed(42)` normal draws with round means and SDs (44.29 + 4z, 61.59 + 8z ps; 1.29 + 1z, 3.52 + 1.5z ns). The time series are a sine wave plus scaled normal draws from seeds 21, 123 and 10.
+- Figs. 6e/6f are `np.random.seed(42)` normal draws with two-decimal means and round SDs (44.29 + 4z, 61.59 + 8z ps; 1.29 + 1z, 3.52 + 1.5z ns). The time series are a sine wave plus scaled normal draws from seeds 21 and 10; the Fig. 7h HC6 and IUP series are two sine terms plus AR(1) noise built from seed-123 normal draws.
 - The paper presents these values as molecular dynamics (MD) results: "The lifetime of H-bonds formed during water molecule transport in OH AWCs and the PA matrix (the sample size for the data is n = 100)" (Fig. 6 caption). It says nothing about random numbers.
 - The published panels plot these values: all 400 Fig. 6e/6f circles, and 5,044 of 5,050 Fig. 7c/7h line vertices.
 - The Results interpret a property of the draws: "the mean residence time of water molecules in OH AWCs exhibited negative values"; 11 of the 100 N(1.29, 1) draws in Fig. 6f are negative.
